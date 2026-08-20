@@ -6,6 +6,10 @@
     "jsx": "react-jsx",
     "skipLibCheck": true,
     "rootDir": "./src",
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    },
     "strict": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
